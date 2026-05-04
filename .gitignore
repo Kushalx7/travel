@@ -1,0 +1,67 @@
+# ======================
+# Node modules
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# Build folders
+# ======================
+dist/
+build/
+.next/
+out/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# TypeScript
+# ======================
+*.tsbuildinfo
+
+# ======================
+# Coverage
+# ======================
+coverage/
+
+# ======================
+# Database (local dev only)
+# ======================
+backend/data/
+*.sqlite
+*.db
+
+# ======================
+# Misc
+# ======================
+*.tmp
+*.cache
